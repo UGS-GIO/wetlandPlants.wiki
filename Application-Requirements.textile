@@ -31,5 +31,5 @@ What time does this project need completed by?
 6) Please outline any other functionality you require in this document:
 -(@dmenuz, update as needed)
 
-<b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/wetlandPlants/wiki/About-Panel-(for-review)" target="_blank">here</a></b>
+<b>Begin creating content for the applications's panels <a href="https://github.com/UGS-GIO/wetlandPlants/wiki/Application-Panels" target="_blank">here</a></b>
 
