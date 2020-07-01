@@ -18,8 +18,10 @@ The new data is accessible by anyone with folder access rights on the Shared Goo
 
 Diane creates the new data from her Access db and moves it onto the Google Shared Drive. Within the site feature class, or within the CSV, she labels the sites that need to be added as “New”. If the new sites are private, their locations are moved, randomly, 1000m in either/both the x,y direction using a short python script. The randomly moved private sites and the public sites are then appended to the SDE feature class. If photos are available for the sites, they are attached to the sites feature class. 
 
-#5. Update Schedule
+# 5. Update Schedule
 
 Twice per year?
 
-#6. Data Services
+# 6. Data Services
+
+https://github.com/UGS-GIO/wetlandPlants/wiki/Data---Service-locations
