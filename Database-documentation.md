@@ -1,4 +1,4 @@
-# 1. Database Name
+# 1. Database locations and name
 
 New data location: New data from Diane is placed on the [Shared Google Drive](M:\Shared drives\UGS_Shared\Web Services\Projects\UWPW - Wetlands Plant Portal\data)
 
