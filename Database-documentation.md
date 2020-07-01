@@ -16,7 +16,7 @@ The new data is accessible by anyone with folder access rights on the Shared Goo
 
 # 4. Workflow
 
-Diane creates the new data from her Access db and moves it onto the Google Shared Drive. Within the site feature class, or within the CSV, she labels the sites that need to be added as “New”. If the new sites are private, their locations are moved, randomly, 1000m in either/both the x,y direction using a short python script. The randomly moved private sites and the public sites are then appended to the SDE feature class. If photos are available for the sites, they are attached to the sites feature class. 
+Diane creates the new data from her Access db and moves it onto the Google Shared Drive. Within the site feature class, or within the CSV, she labels the sites that need to be added as “New”. If the new sites are private, their locations are moved, randomly 500- 1000m in either/both the x,y direction using a short python script. The randomly moved private sites and the public sites are then appended to the SDE feature class. If photos are available for the sites, they are attached to the sites feature class. 
 
 # 5. Update Schedule
 
