@@ -12,11 +12,11 @@ Database schema is documented [here](https://docs.google.com/spreadsheets/d/1-rc
 
 # 3. Permissions
 
-The new data is accessible by anyone with folder access rights on the Shared Google Drive. The final data in the SDE is only accessible by the data manager and the web services manager
+The new data on the Shared Drive is accessible by anyone with folder access rights. The final data in the SDE is only accessible by the data manager and the web services manager.
 
 # 4. Workflow
 
-Diane creates the new data from her Access db and moves it onto the Google Shared Drive. Within the site feature class, or within the CSV, she labels the sites that need to be added as “New”. If the new sites are private, their locations are moved, randomly 500- 1000m in either/both the x,y direction using a short python script. The randomly moved private sites and the public sites are then appended to the SDE feature class. If photos are available for the sites, they are attached to the sites feature class. 
+Diane derived the new data from the project Access database and moves the data onto the Google Shared Drive. She usually provides a CSV and a geodatabase with a point feature class of all the sites. She labels the sites that need to be added as “New”. If the new sites are private, their locations are moved, randomly 500- 1000m in either/both the x,y direction using a short python script. The randomly moved private sites and the public sites are then appended to the SDE feature class. If photos are available for the sites, they are attached in the gdb to the sites feature class. 
 
 # 5. Update Schedule
 
