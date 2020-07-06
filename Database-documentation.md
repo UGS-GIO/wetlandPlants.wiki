@@ -1,10 +1,10 @@
 # 1. Database locations and name
 
-New data location: New data from Diane is placed on the [Shared Google Drive](M:\Shared drives\UGS_Shared\Web Services\Projects\UWPW - Wetlands Plant Portal\data)
+New data location: New data from Diane is placed on the Shared Google Drive. (Shared drives\UGS_Shared\Web Services\Projects\UWPW - Wetlands Plant Portal\data)
 
-Editing db: My Drive- 2020 - DatabaseManagement - PlantPortal - PlantPortalJuly2020
+Editing database: My Drive- 2020 - DatabaseManagement - PlantPortal - PlantPortalJuly2020
 
-Final db: postgreSQL SDE - ugsgwp
+Final database: postgreSQL SDE - ugsgwp
 
 # 2. Schema
 
