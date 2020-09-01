@@ -12,7 +12,7 @@ Database schema is documented [here](https://docs.google.com/spreadsheets/d/1-rc
 
 # 3. Permissions
 
-The new data on the Shared Drive is accessible by anyone with folder access rights. The final data in the SDE is only accessible by the data manager and the web services manager.
+The data that Diane provides is on the Shared Drive and is accessible by anyone with folder access rights. The final data is in the ugsgwp SDE and is only accessible by the data manager and the web services manager.
 
 # 4. Workflow
 
